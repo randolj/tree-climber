@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Ninja Cat: Tree Climber</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="ui">
+
+  <div class="screen" id="menu">
+    <div class="panel">
+      <h1><span class="emoji">🐈‍⬛</span> NINJA CAT</h1>
+      <h2>TREE CLIMBER</h2>
+      <div class="howto">
+        <div><b>HOLD</b> &nbsp;run up the tree</div>
+        <div><b>TAP</b> &nbsp;leap to the other tree</div>
+        <div>Stop moving and you'll <b>slip!</b></div>
+        <div>Dodge <span class="emoji">🌵🐍🐝</span> &nbsp;Grab <span class="emoji">🛡️🍃🐟</span></div>
+      </div>
+      <div class="best">BEST &nbsp;<span id="menu-best">0</span> m</div>
+      <ol id="menu-lb" class="lb"></ol>
+      <button id="btn-start" class="big">🧗 CLIMB!</button>
+      <button id="btn-mute" class="small"></button>
+    </div>
+  </div>
+
+  <div class="screen hidden" id="gameover">
+    <div class="panel">
+      <h1 id="go-title">SCRATCHED!</h1>
+      <div id="go-reason" class="reason"></div>
+      <div class="score-line"><span id="go-score">0</span> m</div>
+      <div id="go-newbest" class="newbest hidden">★ NEW BEST! ★</div>
+      <div id="namerow" class="namerow hidden">
+        <input id="name" maxlength="10" placeholder="YOUR NAME" autocomplete="off">
+        <button id="btn-save" class="small">SAVE</button>
+      </div>
+      <ol id="go-lb" class="lb"></ol>
+      <button id="btn-again" class="big">🔁 CLIMB AGAIN</button>
+      <div class="hint">press <b>R</b> to retry &nbsp;·&nbsp; <b>M</b> to mute</div>
+    </div>
+  </div>
+
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
